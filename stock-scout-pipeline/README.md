@@ -1,6 +1,6 @@
 # Stock Scout Pipeline
 
-Skeleton setup for an hourly stock news scouting, AI triage, and email alert pipeline.
+Skeleton setup for an hourly stock news scouting, AI triage, and email alert pipeline.     
 
 ## Structure
 - `watchlist.json` — List of tickers, company names, and search keywords
